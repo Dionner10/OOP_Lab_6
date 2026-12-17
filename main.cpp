@@ -2,11 +2,15 @@
 #include <iomanip>
 #include "GeometricMean.h"
 #include "DynamicMatrix.h"
+#include <windows.h>
 
 int main() {
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
+
     try {
         // === Завдання 1 ===
-        std::cout << "=== Завдання 1: Середнє геометричне ===\n";
+        std::cout << "=== Завдання 1 ===\n";
         int intArr[] = {2, 8, 4};
         double doubleArr[] = {1.5, 2.5, 3.5, 4.5};
 
@@ -17,7 +21,7 @@ int main() {
                   << geometricMean(doubleArr, 4) << "\n\n";
 
         // === Завдання 2 ===
-        std::cout << "=== Завдання 2: Шаблонний клас 2D масиву ===\n";
+        std::cout << "=== Завдання 2 ===\n";
         std::size_t rows, cols;
         std::cout << "Введіть кількість рядків та стовпців: ";
         std::cin >> rows >> cols;
